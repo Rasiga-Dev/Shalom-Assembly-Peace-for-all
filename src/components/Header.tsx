@@ -1,0 +1,59 @@
+import { Church, Menu, X } from 'lucide-react';
+import { useState } from 'react';
+
+export default function Header() {
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+
+  const scrollToSection = (id: string) => {
+    const element = document.getElementById(id);
+    if (element) {
+      element.scrollIntoView({ behavior: 'smooth' });
+      setIsMenuOpen(false);
+    }
+  };
+
+  return (
+    <header className="fixed top-0 left-0 right-0 bg-white shadow-md z-50">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex justify-between items-center py-4">
+          <div className="flex items-center space-x-3">
+            <Church className="w-8 h-8 text-blue-600" />
+            <div>
+              <h1 className="text-xl font-bold text-gray-900">Shalom Assembly</h1>
+              <p className="text-xs text-gray-600">Tamil & Telugu Church</p>
+            </div>
+          </div>
+
+          <nav className="hidden md:flex space-x-8">
+            <button onClick={() => scrollToSection('home')} className="text-gray-700 hover:text-blue-600 transition">Home</button>
+            <button onClick={() => scrollToSection('about')} className="text-gray-700 hover:text-blue-600 transition">About</button>
+            <button onClick={() => scrollToSection('services')} className="text-gray-700 hover:text-blue-600 transition">Services</button>
+            <button onClick={() => scrollToSection('ministries')} className="text-gray-700 hover:text-blue-600 transition">Ministries</button>
+            <button onClick={() => scrollToSection('gallery')} className="text-gray-700 hover:text-blue-600 transition">Gallery</button>
+            <button onClick={() => scrollToSection('contact')} className="text-gray-700 hover:text-blue-600 transition">Contact</button>
+          </nav>
+
+          <button
+            className="md:hidden"
+            onClick={() => setIsMenuOpen(!isMenuOpen)}
+          >
+            {isMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+          </button>
+        </div>
+      </div>
+
+      {isMenuOpen && (
+        <div className="md:hidden bg-white border-t">
+          <nav className="flex flex-col space-y-4 px-4 py-4">
+            <button onClick={() => scrollToSection('home')} className="text-gray-700 hover:text-blue-600 transition text-left">Home</button>
+            <button onClick={() => scrollToSection('about')} className="text-gray-700 hover:text-blue-600 transition text-left">About</button>
+            <button onClick={() => scrollToSection('services')} className="text-gray-700 hover:text-blue-600 transition text-left">Services</button>
+            <button onClick={() => scrollToSection('ministries')} className="text-gray-700 hover:text-blue-600 transition text-left">Ministries</button>
+            <button onClick={() => scrollToSection('gallery')} className="text-gray-700 hover:text-blue-600 transition text-left">Gallery</button>
+            <button onClick={() => scrollToSection('contact')} className="text-gray-700 hover:text-blue-600 transition text-left">Contact</button>
+          </nav>
+        </div>
+      )}
+    </header>
+  );
+}
