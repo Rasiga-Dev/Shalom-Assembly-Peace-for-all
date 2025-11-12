@@ -1,4 +1,4 @@
-import { Target, Users, Calendar } from 'lucide-react';
+import { Target, Users } from 'lucide-react';
 
 export default function About() {
   return (
@@ -20,18 +20,16 @@ export default function About() {
             </p>
           </div>
 
-          <div className="bg-white p-8 rounded-lg shadow-lg text-center">
-            <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
-              <Calendar className="w-8 h-8 text-blue-600" />
-            </div>
-            <h3 className="text-xl font-bold text-gray-900 mb-3">Established</h3>
-            <p className="text-gray-600">28th June 2017</p>
-            <p className="text-sm text-gray-500 mt-2">
-              <strong>Trustees:</strong><br />
-              Mr. M. Shankar Suresh<br />
-              Mr. S. Kalangi Ajaykumar
+          <div className="mt-8 bg-blue-50 p-6 rounded-lg">
+            <h3 className="text-2xl font-bold text-blue-900 mb-3">Our Trustees</h3>
+            <p className="text-gray-700 leading-relaxed">
+              Mr. M. Shankar Suresh &nbsp; | &nbsp; Mr. S. Kalangi Ajaykumar
+            </p>
+            <p className="text-gray-600 italic mt-3">
+              Faithfully serving in guiding the church with prayer and wisdom.
             </p>
           </div>
+
 
           <div className="bg-white p-8 rounded-lg shadow-lg text-center">
             <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
