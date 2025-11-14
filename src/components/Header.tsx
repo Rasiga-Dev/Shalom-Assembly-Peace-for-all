@@ -26,7 +26,7 @@ export default function Header() {
 
             <div>
               <h1 className="text-xl font-bold text-gray-900">Shalom Assembly</h1>
-              <p className="text-xs text-gray-600">Tamil & Telugu Church</p>
+              <p className="text-xs text-gray-600">Peace for all</p>
             </div>
           </div>
 
