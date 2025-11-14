@@ -1,5 +1,6 @@
-import { Church, Menu, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { useState } from 'react';
+import logo from '../assets/123.jpg'
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -17,7 +18,12 @@ export default function Header() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center py-4">
           <div className="flex items-center space-x-3">
-            <Church className="w-8 h-8 text-blue-600" />
+            <img
+              src={logo}
+              alt="Shalom Assembly Logo"
+              className="w-16 h-16"
+            />
+
             <div>
               <h1 className="text-xl font-bold text-gray-900">Shalom Assembly</h1>
               <p className="text-xs text-gray-600">Tamil & Telugu Church</p>

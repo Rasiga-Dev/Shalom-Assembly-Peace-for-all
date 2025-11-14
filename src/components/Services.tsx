@@ -81,22 +81,40 @@ export default function Services() {
         </div>
 
         <div className="mt-16 bg-gradient-to-r from-blue-600 to-blue-800 rounded-lg shadow-xl p-8 text-white">
-          <h3 className="text-2xl font-bold mb-4">Other Services</h3>
-          <div className="grid md:grid-cols-2 gap-4">
-            <div className="flex items-center">
-              <div className="w-3 h-3 bg-white rounded-full mr-3"></div>
-              <span>Infant Dedication Service</span>
+          <h3 className="text-3xl font-bold mb-6 text-center">Other Services</h3>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div className="bg-white rounded-lg p-4 flex items-center space-x-4">
+              <img
+                src="/src/assets/infant dedication.jpeg"
+                alt="Infant Dedication Service"
+                className="w-16 h-16 rounded-full object-cover"
+              />
+              <span className="text-lg font-medium text-blue-800">Infant Dedication Service</span>
             </div>
-            <div className="flex items-center">
-              <div className="w-3 h-3 bg-white rounded-full mr-3"></div>
-              <span>Baptism Service</span>
+
+            <div className="bg-white rounded-lg p-4 flex items-center space-x-4">
+              <img
+                src="/src/assets/baptism service.jpeg"
+                alt="Baptism Service"
+                className="w-16 h-16 rounded-full object-cover"
+              />
+              <span className="text-lg font-medium text-blue-800">Baptism Service</span>
             </div>
-            <div className="flex items-center">
-              <div className="w-3 h-3 bg-white rounded-full mr-3"></div>
-              <span>Missionary Dedication Service (Supporting 4 Missionaries)</span>
+
+            <div className="bg-white rounded-lg p-4 flex items-center space-x-4">
+              <img
+                src="/src/assets/service missionary.jpeg"
+                alt="Missionary Dedication Service"
+                className="w-16 h-16 rounded-full object-cover"
+              />
+              <span className="text-lg font-medium text-blue-800">
+                Missionary Dedication Service (Supporting 4 Missionaries)
+              </span>
             </div>
           </div>
         </div>
+
+
       </div>
     </section>
   );

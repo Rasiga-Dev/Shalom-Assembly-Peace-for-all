@@ -1,4 +1,4 @@
-import { Heart, Users, Baby, Sparkles, MapPin } from 'lucide-react';
+import { Heart, Users, Baby, Sparkles, MapPin, Home } from 'lucide-react';
 
 export default function Ministries() {
   const ministries = [
@@ -41,7 +41,16 @@ export default function Ministries() {
       verse: 'Go into all the world and preach the gospel to all creation.',
       reference: 'Mark 16:15',
       color: 'from-blue-500 to-cyan-500'
+    },
+    {
+      icon: Home,
+      title: 'Cottage Prayers',
+      schedule: 'Weekly home-based fellowship and intercession',
+      verse: 'For where two or three gather in my name, there am I with them.',
+      reference: 'Matthew 18:20',
+      color: 'from-indigo-500 to-purple-500'
     }
+
   ];
 
   return (
@@ -75,6 +84,8 @@ export default function Ministries() {
             );
           })}
         </div>
+
+
 
         <div className="mt-16 bg-gradient-to-br from-blue-900 to-blue-700 rounded-lg shadow-xl p-8 md:p-12 text-white text-center">
           <h3 className="text-3xl font-bold mb-4">Celebrations & Events</h3>

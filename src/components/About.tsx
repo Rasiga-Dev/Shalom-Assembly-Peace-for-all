@@ -1,8 +1,8 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Users } from "lucide-react";
-
+// import { Users } from "lucide-react";
+import chruch3 from "../assets/chruch3.jpg";
 
 export default function About() {
   return (
@@ -109,57 +109,109 @@ export default function About() {
         </div>
 
         {/* Trustees & Congregation */}
-        <div className="relative mb-24">
-          <div className="absolute inset-0 bg-gradient-to-r from-blue-50 via-blue-100 to-blue-50 opacity-60 rounded-3xl"></div>
+        <section className="relative bg-gradient-to-b from-blue-50 via-white to-blue-100 overflow-hidden py-12">
+          <div className="relative max-w-7xl mx-auto grid lg:grid-cols-2 items-stretch">
 
-          <div className="relative max-w-6xl mx-auto grid md:grid-cols-2 gap-10 py-12 px-6 sm:px-10 lg:px-16">
-            {/* Trustees Section */}
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6 }}
-              className="bg-white/90 backdrop-blur-sm p-10 rounded-2xl shadow-lg border border-blue-100 hover:shadow-2xl hover:-translate-y-1 transition-all duration-500 text-center"
+            {/* LEFT SIDE — Image + Bible Quote */}
+            <div
+              className="relative bg-cover bg-center h-[380px] lg:h-auto"
+              style={{
+                backgroundImage: `url(${chruch3})`, // your image
+              }}
             >
-              <h3 className="text-3xl font-serif font-semibold text-blue-800 mb-4">
-                Our Trustees
-              </h3>
-              <div className="w-20 h-1 bg-blue-600 mx-auto mb-6 rounded-full"></div>
-              <p className="text-gray-700 text-lg leading-relaxed">
-                Mr. <strong>M. Shankar Suresh</strong>
-                <br />
-                Mr. <strong>S. Kalangi Ajaykumar</strong>
-              </p>
-              <p className="text-gray-500 italic mt-4">
-                “Faithfully guiding the church with prayer, unity, and wisdom.”
-              </p>
-            </motion.div>
+              {/* Remove blue overlay and replace with soft transparent gradient */}
+              <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent"></div>
 
-            {/* Congregation Section */}
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.1 }}
-              className="bg-gradient-to-br from-blue-700 to-blue-900 text-white p-10 rounded-2xl shadow-xl hover:-translate-y-1 transition-all duration-500"
-            >
-              <div className="flex justify-center mb-5">
-                <div className="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center ring-2 ring-blue-300">
-                  <Users className="w-8 h-8 text-white" />
+              <div className="relative h-full flex flex-col justify-center items-center text-center px-6 text-white">
+                <blockquote className="text-xl lg:text-2xl font-serif italic leading-relaxed max-w-sm drop-shadow-md">
+                  "But as for me and my household, we will serve the Lord."
+                </blockquote>
+                <p className="mt-3 text-gray-200 text-sm">— Joshua 24:15</p>
+              </div>
+            </div>
+
+            {/* RIGHT SIDE — Trustees & Congregation */}
+            <div className="relative py-10 px-6 sm:px-10 bg-gradient-to-b from-blue-50 via-white to-blue-100 flex flex-col justify-center">
+              <div className="relative max-w-2xl mx-auto text-center">
+                <h2 className="text-3xl font-serif font-bold text-blue-900 mb-4">
+                  Our Church Family
+                </h2>
+                <div className="w-20 h-1 bg-blue-600 mx-auto mb-8 rounded-full"></div>
+
+                {/* Trustees Card */}
+                <div className="relative bg-white rounded-2xl shadow-md p-6 mb-8 border border-blue-100 hover:shadow-xl transition-all duration-500">
+                  <div className="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-gradient-to-br from-blue-700 to-blue-900 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-md border-4 border-white">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      className="w-6 h-6"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={1.8}
+                        d="M17 20h5v-2a3 3 0 00-3-3h-2m-4 5v-2a3 3 0 013-3h2m-6 5h-4v-2a3 3 0 013-3h2m-6 5H3v-2a3 3 0 013-3h2m3-4a3 3 0 100-6 3 3 0 000 6zm9 0a3 3 0 100-6 3 3 0 000 6z"
+                      />
+                    </svg>
+                  </div>
+
+                  <div className="mt-8">
+                    <h3 className="text-2xl font-serif font-semibold text-blue-800 mb-3">
+                      Our Trustees
+                    </h3>
+                    <p className="text-gray-700 text-base mb-1">
+                      <strong>Mr. M. Shankar Suresh</strong>
+                    </p>
+                    <p className="text-gray-700 text-base mb-3">
+                      <strong>Mr. S. Kalangi Ajaykumar</strong>
+                    </p>
+                    <p className="italic text-gray-500 text-sm">
+                      “Faithfully guiding the church with prayer, unity, and wisdom.”
+                    </p>
+                  </div>
+                </div>
+
+                {/* Congregation Card */}
+                <div className="relative bg-gradient-to-br from-blue-800 via-blue-700 to-blue-900 text-white rounded-2xl shadow-md p-6 hover:shadow-xl transition-all duration-500">
+                  <div className="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-white text-blue-800 w-14 h-14 rounded-full flex items-center justify-center shadow-md border-4 border-blue-100">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      className="w-6 h-6"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={1.8}
+                        d="M17 20h5v-2a3 3 0 00-3-3h-2m-4 5v-2a3 3 0 013-3h2m-6 5h-4v-2a3 3 0 013-3h2m-6 5H3v-2a3 3 0 013-3h2m3-4a3 3 0 100-6 3 3 0 000 6zm9 0a3 3 0 100-6 3 3 0 000 6z"
+                      />
+                    </svg>
+                  </div>
+
+                  <div className="mt-8">
+                    <h3 className="text-2xl font-serif font-semibold mb-3">
+                      Our Congregation
+                    </h3>
+                    <p className="text-blue-100 text-base mb-1">
+                      Tamil Families: <strong>27</strong>
+                    </p>
+                    <p className="text-blue-100 text-base">
+                      Telugu Families: <strong>14</strong>
+                    </p>
+                    <p className="italic text-blue-200 mt-3 text-sm">
+                      “One family, united in faith and love for Christ.”
+                    </p>
+                  </div>
                 </div>
               </div>
-              <h3 className="text-3xl font-serif font-semibold mb-4">
-                Our Congregation
-              </h3>
-              <div className="w-20 h-1 bg-white mx-auto mb-6 rounded-full"></div>
-              <p className="text-blue-100 leading-relaxed text-lg">
-                Tamil Families: <strong>27</strong> <br />
-                Telugu Families: <strong>14</strong>
-              </p>
-              <p className="italic mt-4 text-blue-200 text-sm">
-                “One family, united in faith and love for Christ.”
-              </p>
-            </motion.div>
+            </div>
+
           </div>
-        </div>
+        </section>
 
 
         {/* Pastor Section */}
