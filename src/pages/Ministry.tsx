@@ -5,19 +5,20 @@ import aboutBg from "../assets/churchBg.jpg";
 import Footer from "../components/Footer";
 import Ministries from "../components/Ministries";
 
-export default function ServiceUs() {
+export default function Ministry() {
   return (
     <div>
 
       {/* HERO SECTION */}
       <Hero
-        title="Our Services"
-        subtitle="Worship • Fellowship • Prayer • Teaching"
+        title="Our Ministries"
+        subtitle="Serving with Purpose • Growing in Faith • Reaching Lives"
         backgroundImage={aboutBg}
-        bibleVerse={`"Serve the Lord with gladness; come before Him with joyful songs." – Psalm 100:2`}
+        bibleVerse={`"For even the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many." – Mark 10:45`}
       />
-      <Ministries/>
-      <Footer/>
+
+      <Ministries />
+      <Footer />
     </div>
   );
 }
