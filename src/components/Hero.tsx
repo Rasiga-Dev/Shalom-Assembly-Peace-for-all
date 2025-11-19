@@ -67,9 +67,12 @@
 
 interface HeroProps {
   backgroundImage: string;
+  title: string;
+  subtitle: string;
+  bibleVerse: string;
 }
 
-export default function Hero({ backgroundImage }: HeroProps) {
+export default function Hero({ backgroundImage, title, subtitle, bibleVerse }: HeroProps) {
   return (
     <section id="home" className="pt-16">
       <div
@@ -80,17 +83,21 @@ export default function Hero({ backgroundImage }: HeroProps) {
       >
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center">
           <div className="text-white max-w-3xl">
+
+            {/* Dynamic Title */}
             <h1 className="text-5xl md:text-6xl font-bold mb-4 leading-tight drop-shadow-lg">
-              Welcome to Shalom Assembly
+              {title}
             </h1>
 
+            {/* Dynamic Subtitle */}
             <p className="text-xl md:text-2xl mb-10 drop-shadow">
-              Tamil & Telugu Church - Vijayawada
+              {subtitle}
             </p>
 
             <div className="mt-40">
+              {/* Dynamic Bible Verse */}
               <p className="text-lg mb-10 italic drop-shadow-md">
-                "Worship the LORD in the splendor of his holiness; tremble before him, all the earth." <br /> — Psalm 96:9
+                {bibleVerse}
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 mt-6">
@@ -117,6 +124,7 @@ export default function Hero({ backgroundImage }: HeroProps) {
                 </button>
               </div>
             </div>
+
           </div>
         </div>
       </div>
