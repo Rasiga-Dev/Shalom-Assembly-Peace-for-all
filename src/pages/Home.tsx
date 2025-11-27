@@ -108,7 +108,39 @@ export default function Home() {
               growth happen together.
             </p>
           </div>
+        </div>
+      </section>
 
+      {/* ================= MINISTRIES SECTION ================= */}
+      <section className="py-24 bg-gray-50 w-full">
+        <div className="max-w-7xl mx-auto px-6 text-center">
+
+          <h2 className="text-4xl font-bold text-blue-900 mb-12">Our Ministries</h2>
+
+          <div className="grid md:grid-cols-3 gap-12">
+
+            <div className="p-8 bg-blue-50 rounded-3xl shadow-md hover:shadow-lg transition">
+              <h3 className="text-2xl font-semibold text-blue-900 mb-3">Youth Ministry</h3>
+              <p className="text-gray-700">
+                Empowering young believers to grow in Christ and discover their calling.
+              </p>
+            </div>
+
+            <div className="p-8 bg-blue-50 rounded-3xl shadow-md hover:shadow-lg transition">
+              <h3 className="text-2xl font-semibold text-blue-900 mb-3">Women’s Fellowship</h3>
+              <p className="text-gray-700">
+                A strong community of women supporting each other in faith and prayer.
+              </p>
+            </div>
+
+            <div className="p-8 bg-blue-50 rounded-3xl shadow-md hover:shadow-lg transition">
+              <h3 className="text-2xl font-semibold text-blue-900 mb-3">Outreach Ministry</h3>
+              <p className="text-gray-700">
+                Reaching lives in Vijayawada with love, compassion, and prayer outreach.
+              </p>
+            </div>
+
+          </div>
         </div>
       </section>
       <Footer />
