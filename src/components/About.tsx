@@ -130,48 +130,9 @@ export default function About() {
               </div>
             </div>
 
-            {/* RIGHT SIDE — Trustees & Congregation */}
+            {/* RIGHT SIDE — Congregation Only */}
             <div className="relative py-10 px-6 sm:px-10 bg-gradient-to-b from-blue-50 via-white to-blue-100 flex flex-col justify-center">
               <div className="relative max-w-2xl mx-auto text-center">
-                <h2 className="text-3xl font-serif font-bold text-blue-900 mb-4">
-                  Our Church Family
-                </h2>
-                <div className="w-20 h-1 bg-blue-600 mx-auto mb-8 rounded-full"></div>
-
-                {/* Trustees Card */}
-                <div className="relative bg-white rounded-2xl shadow-md p-6 mb-8 border border-blue-100 hover:shadow-xl transition-all duration-500">
-                  <div className="absolute -top-6 left-1/2 transform -translate-x-1/2 bg-gradient-to-br from-blue-700 to-blue-900 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-md border-4 border-white">
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      className="w-6 h-6"
-                      fill="none"
-                      viewBox="0 0 24 24"
-                      stroke="currentColor"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth={1.8}
-                        d="M17 20h5v-2a3 3 0 00-3-3h-2m-4 5v-2a3 3 0 013-3h2m-6 5h-4v-2a3 3 0 013-3h2m-6 5H3v-2a3 3 0 013-3h2m3-4a3 3 0 100-6 3 3 0 000 6zm9 0a3 3 0 100-6 3 3 0 000 6z"
-                      />
-                    </svg>
-                  </div>
-
-                  <div className="mt-8">
-                    <h3 className="text-2xl font-serif font-semibold text-blue-800 mb-3">
-                      Our Trustees
-                    </h3>
-                    <p className="text-gray-700 text-base mb-1">
-                      <strong>Mr. M. Shankar Suresh</strong>
-                    </p>
-                    <p className="text-gray-700 text-base mb-3">
-                      <strong>Mr. S. Kalangi Ajaykumar</strong>
-                    </p>
-                    <p className="italic text-gray-500 text-sm">
-                      “Faithfully guiding the church with prayer, unity, and wisdom.”
-                    </p>
-                  </div>
-                </div>
 
                 {/* Congregation Card */}
                 <div className="relative bg-gradient-to-br from-blue-800 via-blue-700 to-blue-900 text-white rounded-2xl shadow-md p-6 hover:shadow-xl transition-all duration-500">
@@ -210,6 +171,7 @@ export default function About() {
               </div>
             </div>
 
+
           </div>
         </section>
 
@@ -219,47 +181,84 @@ export default function About() {
           initial={{ opacity: 0, y: 40 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9 }}
-          className="md:flex bg-white rounded-2xl overflow-hidden shadow-2xl"
+          className="max-w-5xl mx-auto rounded-2xl overflow-hidden shadow-2xl bg-white mt-20"
         >
-          {/* Left Side */}
-          <div className="md:w-1/3 bg-gradient-to-br from-blue-800 to-blue-600 p-10 text-white flex flex-col items-center justify-center">
-            <div className="w-32 h-32 bg-white rounded-full overflow-hidden mb-6 shadow-lg">
+          {/* TOP BLUE SECTION */}
+          <div className="bg-gradient-to-r from-blue-800 to-blue-600 py-12 text-center text-white">
+            <div className="mx-auto w-32 h-32 rounded-full overflow-hidden border-4 border-white shadow-lg mb-4">
               <img
-                src="/pastor.jpg"
-                alt="Pastor"
-                className="object-cover w-full h-full"
+                src="/src/assets/Picture2.jpg"
+                alt="Pastor John Jebaseelan"
+                className="w-full h-full object-cover"
               />
             </div>
-            <h3 className="text-2xl font-serif font-bold">Pastor</h3>
-            <p className="text-blue-100 italic mt-1">J. John Jebaseelan, B.Th</p>
+
+            <h3 className="text-2xl font-serif font-bold">
+              Ps. John Jebaseelan
+            </h3>
+            <p className="text-blue-100 italic mt-1">
+              B.Sc, B.Th, MSW
+            </p>
+            <p className="text-blue-200 text-sm mt-1">
+              Prophetic Preacher of God’s Word
+            </p>
           </div>
 
-          {/* Right Side */}
-          <div className="md:w-2/3 p-10">
+          {/* BOTTOM WHITE SECTION */}
+          <div className="p-10">
             <h3 className="text-2xl font-serif font-bold text-gray-900 mb-4">
               About the Leader
             </h3>
-            <p className="text-gray-700 mb-5 leading-relaxed">
-              Pastor J. John Jebaseelan is a native of Pannavilai, a small
-              village in Thoothukudi, Tamil Nadu. He has been serving God for
-              more than 20 years and was chosen by God to do His ministry among
-              the people of Vijayawada.
+
+            <p className="text-gray-700 leading-relaxed mb-4">
+              God gave an encounter through two visions early in the morning on
+              <strong> 26th January 2000</strong>, calling him to be a blessing to
+              the nations.
             </p>
-            <div className="border-l-4 border-blue-600 pl-4 mb-5">
-              <p className="text-gray-700 leading-relaxed">
-                <strong>Family:</strong>
-                <br />
-                Wife: Mrs. Leah
-                <br />
-                Children: One daughter and one son
+
+            <p className="text-gray-700 leading-relaxed mb-4">
+              He completed his theological studies with distinction and served
+              in a Christian organization, <strong>India Gospel League</strong>,
+              for 12 years. In January 2019, he resigned and stepped fully into
+              church ministry.
+            </p>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+              He pastors a church in <strong>Vijayawada, Andhra Pradesh</strong>,
+              conducting Tamil and Telugu worship services every Sunday with
+              more than <strong>120 believers</strong>. Daily intercessory prayer
+              meetings are held for the nation from <strong>10:00 AM to 1:30 PM</strong>.
+            </p>
+
+            {/* EXPERIENCE */}
+            <div className="border-l-4 border-blue-700 pl-4 mb-6">
+              <h4 className="font-semibold text-gray-800 mb-2">Experience</h4>
+              <ul className="text-gray-700 text-sm leading-relaxed list-disc list-inside">
+                <li>B.Th – 3 years</li>
+                <li>12 years as State Coordinator (2006–2018)</li>
+                <li>5 years as Church Pastor (2019–2024)</li>
+              </ul>
+            </div>
+
+            <p className="text-gray-700 leading-relaxed mb-6">
+              He travels across India and nations like <strong>Germany, Czech Republic,
+                Sri Lanka, and Nepal</strong>, preaching the Gospel, conducting pastors’
+              conferences, and training leaders with prophetic direction.
+            </p>
+
+            {/* FAMILY */}
+            <div className="bg-gray-50 p-4 rounded-lg">
+              <p className="text-gray-800 font-semibold mb-1">Family</p>
+              <p className="text-gray-700 text-sm">
+                Wife: Mrs. Leah <br />
+                Children: Jesleah (Daughter), Judah (Son)
               </p>
             </div>
-            <p className="text-gray-600 italic leading-relaxed">
-              With dedication and faith, Pastor Jebaseelan continues to guide
-              our community in spiritual growth and service to the Lord.
-            </p>
           </div>
         </motion.div>
+
+
+
       </div>
     </section>
   );

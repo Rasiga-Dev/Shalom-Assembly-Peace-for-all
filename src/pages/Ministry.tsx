@@ -1,7 +1,7 @@
 "use client";
 
 import Hero from "../components/Hero";
-import aboutBg from "../assets/churchBg.jpg";
+import aboutBg from "../assets/img10.jpg";
 import Footer from "../components/Footer";
 import Ministries from "../components/Ministries";
 

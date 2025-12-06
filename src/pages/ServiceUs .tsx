@@ -1,7 +1,7 @@
 "use client";
 
 import Hero from "../components/Hero";
-import aboutBg from "../assets/churchBg.jpg";
+import aboutBg from "../assets/img6.jpg";
 import Footer from "../components/Footer";
 import Services from "../components/Services";
 import { useNavigate } from "react-router-dom";
