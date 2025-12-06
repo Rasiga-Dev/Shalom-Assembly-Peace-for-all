@@ -4,10 +4,10 @@ export default function Services() {
   const generalServices = [
     { day: '1st Day of Month', time: '6.00 a.m – 7.00 a.m', service: 'Monthly Promise (Online)', online: true },
     { day: 'Sunday', time: '10.00 a.m – 12.30 p.m', service: 'Tamil Service & Sunday School', online: false },
-    { day: 'Sunday', time: '6.00 p.m – 8.30 p.m', service: 'Telugu Service', online: false },
+    { day: 'Sunday', time: '6.00 p.m – 8.00 p.m', service: 'Telugu Service', online: false },
     { day: 'Mon – Sat', time: '10.00 a.m – 1.30 p.m', service: 'Prayer Tower Ministry', online: false },
-    { day: 'Tuesday', time: '7.00 p.m – 9.00 p.m', service: 'Deliverance & Healing Ministry (Online)', online: true },
-    { day: 'Wednesday', time: '8.00 p.m – 9.00 p.m', service: 'Learning Together Hour', online: true },
+    { day: 'Tuesday', time: '7.00 p.m – 9.00 p.m', service: 'Deliverance & Healing Ministry ', online: false },
+    { day: 'Wednesday', time: '8.00 p.m – 9.00 p.m', service: 'Learning Together Hour (Online)', online: true },
     { day: 'Thursday', time: '10.00 a.m – 1.30 p.m', service: 'Fasting Prayer', online: false },
     { day: 'Saturday', time: '7.00 p.m – 8.00 p.m', service: 'Youth Ministry', online: false },
   ];
@@ -15,7 +15,7 @@ export default function Services() {
   const specialServices = [
     { title: '1st Sunday', description: 'Mission Sunday Service - Congregation brings offerings for auction. Funds support 3 Missionaries' },
     { title: '3rd Sunday', description: 'Holy Communion Service' },
-    { title: 'Last Friday', description: 'All-Night Prayer' },
+    { title: 'Last Friday', description: 'Night Prayer' },
   ];
 
   return (

@@ -1,6 +1,5 @@
 import Hero from "../components/Hero";
 import churchBg from "../assets/churchBg.jpg";
-import { motion } from "framer-motion";
 import Footer from "../components/Footer";
 
 export default function Home() {
@@ -28,45 +27,7 @@ export default function Home() {
             Inspired by the heart of global ministries focused on truth and discipleship.
           </p>
 
-          {/* Vision & Mission Split Section */}
-          <section className="py-24 bg-gradient-to-b from-blue-50 via-white to-blue-50 mt-16">
-            <div className="max-w-7xl mx-auto px-6 md:px-12">
-              <motion.div
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.8 }}
-                className="grid md:grid-cols-2 gap-12"
-              >
-                {/* Mission Card */}
-                <div className="bg-white rounded-3xl shadow-lg p-10 text-center border border-blue-100 hover:shadow-2xl transition-all duration-500">
-                  <h3 className="text-3xl md:text-4xl font-serif italic text-blue-900 mb-4">
-                    Our Mission
-                  </h3>
-                  <div className="w-20 h-1 bg-blue-600 mx-auto mb-6 rounded-full"></div>
-                  <p className="text-gray-700 text-lg leading-relaxed max-w-md mx-auto">
-                    “To spread the Gospel of Christ across Vijayawada through worship,
-                    prayer, and community service — empowering lives through faith,
-                    compassion, and the power of God's love to transform communities.”
-                  </p>
-                </div>
-
-                {/* Vision Card */}
-                <div className="bg-white rounded-3xl shadow-lg p-10 text-center border border-blue-100 hover:shadow-2xl transition-all duration-500">
-                  <h3 className="text-3xl md:text-4xl font-serif italic text-blue-900 mb-4">
-                    Our Vision
-                  </h3>
-                  <div className="w-20 h-1 bg-blue-600 mx-auto mb-6 rounded-full"></div>
-                  <p className="text-gray-700 text-lg leading-relaxed max-w-md mx-auto">
-                    “To build and root the church in the revelatory teaching of God's
-                    word, revealing the Father's heart and preparing His people for
-                    Christ’s return. Empower pastors, leaders, and the next generation
-                    to manifest God’s kingdom on earth and provide prophetic guidance
-                    to align with God's plan.”
-                  </p>
-                </div>
-              </motion.div>
-            </div>
-          </section>
+          
 
           <div className="mt-16">
             <button
