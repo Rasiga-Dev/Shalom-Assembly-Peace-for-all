@@ -140,9 +140,10 @@ import galleryBg from "../assets/gallery.png";
 export default function GalleryPage() {
   return (
     <div
-      className="w-full h-[700px] bg-cover bg-center pb-5"
+      className="w-full h-screen bg-cover bg-center p-5 m-5"
       style={{ backgroundImage: `url(${galleryBg})` }}
     >
     </div>
   );
 }
+

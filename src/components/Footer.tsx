@@ -83,7 +83,7 @@ export default function Footer() {
             </p>
 
             <div className="bg-blue-600 hover:bg-blue-700 transition p-4 rounded-lg text-center cursor-pointer">
-              <p className="font-semibold">Join Us for Worship</p>
+              <p className="font-semibold"><a href="/contact">Join Us for Worship</a></p>
               <p className="text-sm text-blue-100 mt-1">
                 Sundays at 10:00 AM & 6:00 PM
               </p>

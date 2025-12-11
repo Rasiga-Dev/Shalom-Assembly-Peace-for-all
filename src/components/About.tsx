@@ -67,46 +67,7 @@ export default function About() {
           </div>
         </section>
 
-        {/* Ministerial Background Section */}
-        <div className="grid md:grid-cols-2 gap-10 mb-20 items-center">
-          {/* Text Section */}
-          <motion.div
-            initial={{ opacity: 0, x: -30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.6 }}
-            className="bg-white p-10 rounded-2xl shadow-md"
-          >
-            <h3 className="text-3xl font-serif font-bold text-gray-900 mb-4 border-l-4 border-blue-600 pl-3">
-              Ministerial Background
-            </h3>
-            <div className="text-gray-700 leading-relaxed space-y-4">
-              <p>
-                He holds a <strong>B.Th.</strong> degree from <strong>ABT Bible Institute, Chennai</strong>.
-              </p>
-              <p>
-                He served as a <strong>Street Evangelist</strong> and led <strong>Village Ministry</strong> across India
-                from <strong>2010 to 2014</strong>.
-              </p>
-              <p>
-                Since <strong>2014</strong>, he has been ministering full-time, dedicating his life to spreading God’s Word.
-              </p>
-            </div>
-          </motion.div>
-
-          {/* Image Section */}
-          <motion.div
-            initial={{ opacity: 0, x: 30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.6, delay: 0.1 }}
-            className="rounded-2xl overflow-hidden shadow-xl"
-          >
-            <img
-              src="https://images.pexels.com/photos/8468089/pexels-photo-8468089.jpeg"
-              alt="Ministerial Work"
-              className="w-full h-full object-cover"
-            />
-          </motion.div>
-        </div>
+        
 
         {/* Trustees & Congregation */}
         <section className="relative bg-gradient-to-b from-blue-50 via-white to-blue-100 overflow-hidden py-12">

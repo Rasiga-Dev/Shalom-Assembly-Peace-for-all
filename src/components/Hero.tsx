@@ -76,10 +76,10 @@ export default function Hero({ backgroundImage, title, subtitle, bibleVerse }: H
   return (
     <section id="home" className="pt-16">
       <div
-        className="relative h-[600px] bg-cover bg-center bg-no-repeat"
-        style={{
-          backgroundImage: `url(${backgroundImage})`,
-        }}
+        className="relative h-[600px] bg-blue-900"
+        // style={{
+        //   backgroundImage: `url(${backgroundImage})`,
+        // }}
       >
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex items-center">
           <div className="text-white max-w-3xl">
@@ -120,7 +120,7 @@ export default function Hero({ backgroundImage, title, subtitle, bibleVerse }: H
                   }
                   className="px-8 py-3 bg-transparent border-2 border-white text-white rounded-lg font-semibold hover:bg-white hover:text-blue-900 transition"
                 >
-                  Contact Us
+                  <a href="/contact">Contact Us</a>
                 </button>
               </div>
             </div>
