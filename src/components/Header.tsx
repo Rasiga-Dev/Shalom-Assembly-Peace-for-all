@@ -91,8 +91,8 @@ export default function Header() {
           <div className="flex items-center space-x-3">
             <img src={logo} alt="Shalom Assembly Logo" className="w-16 h-16" />
             <div>
-              <h1 className="text-xl font-bold text-gray-900">Shalom Assembly</h1>
-              <p className="text-xs text-gray-600">Peace for all</p>
+              <h1 className="text-xl font-bold text-gray-900">Peace For All</h1>
+              <p className="text-xs text-gray-600">Shalom Assembly</p>
             </div>
           </div>
 

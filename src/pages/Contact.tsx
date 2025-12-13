@@ -235,7 +235,7 @@ import Footer from "../components/Footer";
 import img1 from "../assets/img12.jpg";
 
 /** Your WhatsApp Number (no +) */
-const WHATSAPP_NUMBER = "917448389404";
+const WHATSAPP_NUMBER = "919849621090";
 
 type FormState = {
   name: string;

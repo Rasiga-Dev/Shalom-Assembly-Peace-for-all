@@ -83,7 +83,7 @@ export default function Footer() {
             </p>
 
             <div className="bg-blue-600 hover:bg-blue-700 transition p-4 rounded-lg text-center cursor-pointer">
-              <p className="font-semibold"><a href="/contact">Join Us for Worship</a></p>
+              <p className="font-semibold"><a href="/contact">Join Us for Prayer</a></p>
               <p className="text-sm text-blue-100 mt-1">
                 Sundays at 10:00 AM & 6:00 PM
               </p>
@@ -95,7 +95,7 @@ export default function Footer() {
         {/* BOTTOM */}
         <div className="border-t border-gray-800 mt-8 pt-8 text-center">
           <p className="text-gray-400 text-sm">
-            © {new Date().getFullYear()} Shalom Assembly Tamil & Telugu Church.
+            © {new Date().getFullYear()} Peace For All - Shalom Assembly Tamil & Telugu Church.
             All rights reserved.
           </p>
 
