@@ -337,7 +337,7 @@ export default function ContactUs() {
       <Hero
         title="Contact Us"
         subtitle="We’re Here to Pray, Support, and Walk With You"
-        backgroundImage={img1}
+        backgroundImage=""
         bibleVerse={`"Call to Me and I will answer you and tell you great and unsearchable things you do not know." – Jeremiah 33:3`}
       />
 
