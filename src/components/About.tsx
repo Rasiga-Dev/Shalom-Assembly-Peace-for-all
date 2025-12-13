@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 // import { Users } from "lucide-react";
 import chruch3 from "../assets/chruch3.jpg";
+import Picture2 from "../assets/Picture2.jpg";
 
 export default function About() {
   return (
@@ -67,7 +68,7 @@ export default function About() {
           </div>
         </section>
 
-        
+
 
         {/* Trustees & Congregation */}
         <section className="relative bg-gradient-to-b from-blue-50 via-white to-blue-100 overflow-hidden py-12">
@@ -139,84 +140,104 @@ export default function About() {
 
         {/* Pastor Section */}
         <motion.div
-          initial={{ opacity: 0, y: 40 }}
+          initial={{ opacity: 0, y: 50 }}
           whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.9 }}
-          className="max-w-5xl mx-auto rounded-2xl overflow-hidden shadow-2xl bg-white mt-20"
+          transition={{ duration: 1, ease: "easeOut" }}
+          className="max-w-6xl mx-auto rounded-3xl overflow-hidden shadow-2xl bg-white mt-24"
         >
-          {/* TOP BLUE SECTION */}
-          <div className="bg-gradient-to-r from-blue-800 to-blue-600 py-12 text-center text-white">
-            <div className="mx-auto w-32 h-32 rounded-full overflow-hidden border-4 border-white shadow-lg mb-4">
-              <img
-                src="/src/assets/Picture2.jpg"
-                alt="Pastor John Jebaseelan"
-                className="w-full h-full object-cover"
-              />
-            </div>
+          {/* TOP ROYAL BLUE SECTION */}
+          <div className="bg-gradient-to-r from-blue-900 via-blue-800 to-blue-700 py-14 text-center text-white relative">
 
-            <h3 className="text-2xl font-serif font-bold">
-              Ps. John Jebaseelan
-            </h3>
-            <p className="text-blue-100 italic mt-1">
-              B.Sc, B.Th, MSW
-            </p>
-            <p className="text-blue-200 text-sm mt-1">
-              Prophetic Preacher of God’s Word
-            </p>
+            {/* Glow Effect */}
+            <div className="absolute inset-0 bg-white/5 backdrop-blur-sm"></div>
+
+            <div className="relative z-10">
+              <div className="mx-auto w-36 h-36 rounded-full overflow-hidden border-4 border-white shadow-xl mb-5">
+                <img
+                  src={Picture2}
+                  alt="Pastor John Jebaseelan"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+
+              <h3 className="text-3xl font-serif font-bold tracking-wide">
+                Ps. John Jebaseelan
+              </h3>
+
+              <p className="text-blue-100 italic mt-1">
+                B.Sc, B.Th, MSW
+              </p>
+
+              <p className="text-blue-200 text-sm mt-2 tracking-wider uppercase">
+                Prophetic Preacher of God’s Word
+              </p>
+            </div>
           </div>
 
-          {/* BOTTOM WHITE SECTION */}
-          <div className="p-10">
-            <h3 className="text-2xl font-serif font-bold text-gray-900 mb-4">
-              About the Leader
+          {/* BOTTOM CONTENT */}
+          <div className="p-10 md:p-14">
+            <h3 className="text-3xl font-serif font-bold text-gray-900 mb-6">
+              About the Servant of God
             </h3>
 
             <p className="text-gray-700 leading-relaxed mb-4">
-              God gave an encounter through two visions early in the morning on
-              <strong> 26th January 2000</strong>, calling him to be a blessing to
-              the nations.
+              In the early hours of the morning on
+              <strong> 26th January 2000</strong>, the Lord
+              encountered His servant through two divine visions,
+              calling him to be a blessing to the nations.
             </p>
 
             <p className="text-gray-700 leading-relaxed mb-4">
-              He completed his theological studies with distinction and served
-              in a Christian organization, <strong>India Gospel League</strong>,
-              for 12 years. In January 2019, he resigned and stepped fully into
-              church ministry.
+              He completed his theological education with distinction
+              and faithfully served in the Christian organization
+              <strong> India Gospel League</strong> for
+              <strong> 12 years</strong>.
+              In January 2019, responding to God’s call,
+              he resigned and entered full-time church ministry.
             </p>
 
-            <p className="text-gray-700 leading-relaxed mb-6">
-              He pastors a church in <strong>Vijayawada, Andhra Pradesh</strong>,
-              conducting Tamil and Telugu worship services every Sunday with
-              more than <strong>120 believers</strong>. Daily intercessory prayer
-              meetings are held for the nation from <strong>10:00 AM to 1:30 PM</strong>.
+            <p className="text-gray-700 leading-relaxed mb-8">
+              He currently pastors a growing church in
+              <strong> Vijayawada, Andhra Pradesh</strong>,
+              conducting both Tamil and Telugu worship services
+              every Sunday with over
+              <strong> 120 believers</strong>.
+              Daily intercessory prayer meetings are held for the nation
+              from <strong>10:00 AM – 1:30 PM</strong>.
             </p>
 
-            {/* EXPERIENCE */}
-            <div className="border-l-4 border-blue-700 pl-4 mb-6">
-              <h4 className="font-semibold text-gray-800 mb-2">Experience</h4>
-              <ul className="text-gray-700 text-sm leading-relaxed list-disc list-inside">
-                <li>B.Th – 3 years</li>
-                <li>12 years as State Coordinator (2006–2018)</li>
-                <li>5 years as Church Pastor (2019–2024)</li>
+            {/* EXPERIENCE BLOCK */}
+            <div className="border-l-4 border-blue-800 pl-6 mb-8">
+              <h4 className="font-semibold text-gray-900 mb-3 text-lg">
+                Ministry Experience
+              </h4>
+              <ul className="text-gray-700 text-sm leading-relaxed space-y-1 list-disc list-inside">
+                <li>B.Th – 3 Years of Theological Training</li>
+                <li>State Coordinator – 12 Years (2006 – 2018)</li>
+                <li>Senior Pastor – 5+ Years (2019 – Present)</li>
               </ul>
             </div>
 
-            <p className="text-gray-700 leading-relaxed mb-6">
-              He travels across India and nations like <strong>Germany, Czech Republic,
-                Sri Lanka, and Nepal</strong>, preaching the Gospel, conducting pastors’
-              conferences, and training leaders with prophetic direction.
+            <p className="text-gray-700 leading-relaxed mb-8">
+              The Lord has taken him across India and nations such as
+              <strong> Germany, Czech Republic, Sri Lanka, and Nepal</strong>,
+              where he ministers the Gospel, conducts pastors’
+              conferences, and equips leaders with prophetic insight.
             </p>
 
-            {/* FAMILY */}
-            <div className="bg-gray-50 p-4 rounded-lg">
-              <p className="text-gray-800 font-semibold mb-1">Family</p>
-              <p className="text-gray-700 text-sm">
+            {/* FAMILY CARD */}
+            <div className="bg-gradient-to-r from-gray-50 to-gray-100 p-5 rounded-xl shadow-inner">
+              <p className="text-gray-900 font-semibold mb-1">
+                Family
+              </p>
+              <p className="text-gray-700 text-sm leading-relaxed">
                 Wife: Mrs. Leah <br />
                 Children: Jesleah (Daughter), Judah (Son)
               </p>
             </div>
           </div>
         </motion.div>
+
 
 
 

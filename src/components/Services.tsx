@@ -1,4 +1,7 @@
 import { Calendar, Clock, Wifi, Flame } from 'lucide-react';
+import infantdedication from '../assets/infant dedication.jpeg';
+import baptismservice from '../assets/baptism service.jpeg';
+import servicemissionary from '../assets/service missionary.jpeg';
 
 export default function Services() {
   const generalServices = [
@@ -85,7 +88,7 @@ export default function Services() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
             <div className="bg-white rounded-lg p-4 flex items-center space-x-4">
               <img
-                src="/src/assets/infant dedication.jpeg"
+                src={infantdedication}
                 alt="Infant Dedication Service"
                 className="w-16 h-16 rounded-full object-cover"
               />
@@ -94,7 +97,7 @@ export default function Services() {
 
             <div className="bg-white rounded-lg p-4 flex items-center space-x-4">
               <img
-                src="/src/assets/baptism service.jpeg"
+                src={baptismservice}
                 alt="Baptism Service"
                 className="w-16 h-16 rounded-full object-cover"
               />
@@ -103,7 +106,7 @@ export default function Services() {
 
             <div className="bg-white rounded-lg p-4 flex items-center space-x-4">
               <img
-                src="/src/assets/service missionary.jpeg"
+                src={servicemissionary}
                 alt="Missionary Dedication Service"
                 className="w-16 h-16 rounded-full object-cover"
               />
