@@ -8,6 +8,12 @@ import ServiceUs from "./pages/ServiceUs ";
 import GalleryUs from "./pages/Gallery";
 import Ministry from "./pages/Ministry";
 import ContactUs from "./pages/Contact";
+import PrayerTower from "./components/PrayerTower";
+import WomenFellowship from "./components/WomenFellowship";
+import KidsMinistry from "./components/KidsMinistry";
+import YouthMinistry from "./components/YouthMinistry";
+import VillageMinistry from "./components/VillageMinistry";
+import CottagePrayers from "./components/CottagePrayers";
 
 
 function App() {
@@ -22,6 +28,12 @@ function App() {
         <Route path="/ministries" element={<Ministry/>} />
         <Route path="/gallery" element={<GalleryUs/>} />
         <Route path="/contact" element={<ContactUs/>} />
+         <Route path="/prayer-tower" element={<PrayerTower />} />
+        <Route path="/women-fellowship" element={<WomenFellowship />} />
+        <Route path="/kids-ministry" element={<KidsMinistry />} />
+        <Route path="/youth-ministry" element={<YouthMinistry />} />
+        <Route path="/village-ministry" element={<VillageMinistry />} />
+        <Route path="/cottage-prayers" element={<CottagePrayers />} />
       </Routes>
     </div>
   );

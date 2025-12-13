@@ -1,4 +1,6 @@
 import { Heart, Users, Baby, Sparkles, MapPin, Home } from 'lucide-react';
+import { Link } from 'react-router-dom';
+
 
 export default function Ministries() {
   const ministries = [
@@ -8,7 +10,8 @@ export default function Ministries() {
       schedule: 'Monday – Saturday, 10.00 a.m – 1.30 p.m',
       verse: 'The prayer of a righteous person is powerful and effective.',
       reference: 'James 5:16',
-      color: 'from-red-500 to-pink-500'
+      color: 'from-red-500 to-pink-500',
+       link: '/prayer-tower'
     },
     {
       icon: Users,
@@ -16,7 +19,8 @@ export default function Ministries() {
       schedule: 'Regular meetings',
       verse: 'God is within her, she will not fall; God will help her at break of day.',
       reference: 'Psalm 46:5',
-      color: 'from-purple-500 to-pink-500'
+      color: 'from-purple-500 to-pink-500',
+      link: '/women-fellowship'
     },
     {
       icon: Baby,
@@ -24,7 +28,8 @@ export default function Ministries() {
       schedule: 'Every Sunday',
       verse: 'Let the little children come to me, and do not hinder them, for to such belongs the kingdom of God.',
       reference: 'Luke 18:16',
-      color: 'from-yellow-500 to-orange-500'
+      color: 'from-yellow-500 to-orange-500',
+       link: '/kids-ministry'
     },
     {
       icon: Sparkles,
@@ -32,7 +37,8 @@ export default function Ministries() {
       schedule: 'Saturday 7.00 p.m – 8.00 p.m',
       verse: "Don't let anyone look down on you because you are young, but set an example for the believers in speech, in conduct, in love, in faith.",
       reference: '1 Timothy 4:12',
-      color: 'from-green-500 to-teal-500'
+      color: 'from-green-500 to-teal-500',
+       link: '/youth-ministry'
     },
     {
       icon: MapPin,
@@ -40,7 +46,8 @@ export default function Ministries() {
       schedule: 'Outreach programs',
       verse: 'Go into all the world and preach the gospel to all creation.',
       reference: 'Mark 16:15',
-      color: 'from-blue-500 to-cyan-500'
+      color: 'from-blue-500 to-cyan-500',
+      link: '/village-ministry'
     },
     {
       icon: Home,
@@ -48,7 +55,8 @@ export default function Ministries() {
       schedule: 'Weekly home-based fellowship and intercession',
       verse: 'For where two or three gather in my name, there am I with them.',
       reference: 'Matthew 18:20',
-      color: 'from-indigo-500 to-purple-500'
+      color: 'from-indigo-500 to-purple-500',
+      link: '/cottage-prayers'
     }
 
   ];
@@ -79,6 +87,11 @@ export default function Ministries() {
                     "{ministry.verse}"
                   </blockquote>
                   <p className="text-sm text-gray-500 font-medium">— {ministry.reference}</p>
+                </div>
+                <div className="p-6 border-t border-gray-200">
+                  <Link to={ministry.link} className="text-blue-600 hover:underline font-semibold">
+                    Learn More &rarr;
+                  </Link>
                 </div>
               </div>
             );

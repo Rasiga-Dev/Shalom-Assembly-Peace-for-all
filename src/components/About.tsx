@@ -44,9 +44,7 @@ export default function About() {
                 </h3>
                 <div className="w-20 h-1 bg-blue-600 mx-auto mb-6 rounded-full"></div>
                 <p className="text-gray-700 text-lg leading-relaxed max-w-md mx-auto">
-                  “To spread the Gospel of Christ across Vijayawada through worship,
-                  prayer, and community service — empowering lives through faith,
-                  compassion, and the power of God's love to transform communities.”
+                  “To spread the Gospel of Christ across Andhra Pradesh and Telangana through worship, prayer, and community service — empowering lives through faith, compassion, and the power of God's love to transform communities.”
                 </p>
               </div>
 
